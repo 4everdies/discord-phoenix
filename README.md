@@ -6,9 +6,9 @@
 
 **small rust patcher for discord phoenix on windows**
 
+[![Build](https://img.shields.io/github/actions/workflow/status/4everdies/discord-phoenix/build.yml?style=for-the-badge&label=build)](https://github.com/4everdies/discord-phoenix/actions)
 [![Stars](https://img.shields.io/github/stars/4everdies/discord-phoenix?style=for-the-badge&color=7891FF)](https://github.com/4everdies/discord-phoenix/stargazers)
-[![Forks](https://img.shields.io/github/forks/4everdies/discord-phoenix?style=for-the-badge&color=7891FF)](https://github.com/4everdies/discord-phoenix/network/members)
-[![Issues](https://img.shields.io/github/issues/4everdies/discord-phoenix?style=for-the-badge&color=7891FF)](https://github.com/4everdies/discord-phoenix/issues)
+[![Release](https://img.shields.io/github/v/release/4everdies/discord-phoenix?style=for-the-badge&color=7891FF)](https://github.com/4everdies/discord-phoenix/releases)
 
 *if you like it drop a star ⭐️*
 

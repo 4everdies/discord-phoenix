@@ -1,0 +1,25 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: build
+        run: cargo build --release
+      - name: package
+        run: |
+          mkdir dist
+          copy target\release\discord-phoenix.exe dist\
+          Compress-Archive -Path dist\discord-phoenix.exe -DestinationPath dist\discord-phoenix-windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discord-phoenix-windows-x64
+          path: dist/discord-phoenix-windows-x64.zip
