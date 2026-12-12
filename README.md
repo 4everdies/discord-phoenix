@@ -19,6 +19,11 @@ discord-phoenix is a tiny patcher i made for Discord Phoenix.
 it finds the exe, makes a backup, and patches the access gate.
 works on the current windows build i tested.
 
+## showcase
+
+[watch the demonstration](https://files.catbox.moe/mdvbod.mp4)
+
+
 ## how to build
 1. clone the repo:
    ```bash
